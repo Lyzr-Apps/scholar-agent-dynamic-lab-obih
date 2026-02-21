@@ -1,0 +1,18 @@
+{
+  "app_name": "ResearchAccel",
+  "created_at": "2026-02-21",
+  "agent_ids": {
+    "Paper Retrieval Agent": "699965500fc64800c899bc8c",
+    "Insight Extraction Agent": "6999653aa63b170a3b8171a3",
+    "Summary Generation Agent": "6999653a33bee1a8dbeac355",
+    "Research Orchestrator": "699965650fc64800c899bc9a"
+  },
+  "manager_agent_id": "699965650fc64800c899bc9a",
+  "sub_agent_ids": [
+    "699965500fc64800c899bc8c",
+    "6999653aa63b170a3b8171a3",
+    "6999653a33bee1a8dbeac355"
+  ],
+  "workflow_pattern": "manager-subagent",
+  "primary_agent_id": "699965650fc64800c899bc9a"
+}

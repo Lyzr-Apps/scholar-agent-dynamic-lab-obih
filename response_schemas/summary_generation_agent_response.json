@@ -1,0 +1,40 @@
+{
+  "agent_name": "Summary Generation Agent",
+  "agent_id": "6999653a33bee1a8dbeac355",
+  "description": "Produces structured summaries for each paper including objective, key findings, methodology, relevance score, and citation-ready references formatted for academic use",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summaries": [
+      {
+        "paper_title": "string",
+        "objective": "string",
+        "key_findings": [
+          "string"
+        ],
+        "methodology": "string",
+        "relevance": "string",
+        "relevance_score": "string",
+        "citation": "string",
+        "summary": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "summaries": [
+      {
+        "paper_title": "sample string",
+        "objective": "sample string",
+        "key_findings": [
+          "sample string"
+        ],
+        "methodology": "sample string",
+        "relevance": "sample string",
+        "relevance_score": "sample string",
+        "citation": "sample string",
+        "summary": "sample string"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "agent_name": "Paper Retrieval Agent",
+  "agent_id": "699965500fc64800c899bc8c",
+  "description": "Searches ArXiv for academic papers matching the user's query, fetches metadata (title, authors, abstract, categories), and returns candidate papers to the manager",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "papers": [
+      {
+        "title": "string",
+        "authors": "string",
+        "abstract": "string",
+        "categories": "string",
+        "date": "string",
+        "arxiv_id": "string",
+        "url": "string"
+      }
+    ],
+    "query_used": "string",
+    "total_found": "string"
+  },
+  "example_response": {
+    "papers": [
+      {
+        "title": "sample string",
+        "authors": "sample string",
+        "abstract": "sample string",
+        "categories": "sample string",
+        "date": "sample string",
+        "arxiv_id": "sample string",
+        "url": "sample string"
+      }
+    ],
+    "query_used": "sample string",
+    "total_found": "sample string"
+  }
+}

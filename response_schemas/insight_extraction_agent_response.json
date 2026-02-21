@@ -1,0 +1,44 @@
+{
+  "agent_name": "Insight Extraction Agent",
+  "agent_id": "6999653aa63b170a3b8171a3",
+  "description": "Analyzes paper abstracts and metadata to extract key findings, methodology notes, important citations, and assigns topic categories based on content analysis",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analyzed_papers": [
+      {
+        "paper_title": "string",
+        "key_findings": [
+          "string"
+        ],
+        "methodology": "string",
+        "citations": "string",
+        "topic_categories": [
+          "string"
+        ],
+        "relevance_score": "string"
+      }
+    ],
+    "topic_groups": "string",
+    "cross_paper_themes": "string"
+  },
+  "example_response": {
+    "analyzed_papers": [
+      {
+        "paper_title": "sample string",
+        "key_findings": [
+          "sample string"
+        ],
+        "methodology": "sample string",
+        "citations": "sample string",
+        "topic_categories": [
+          "sample string"
+        ],
+        "relevance_score": "sample string"
+      }
+    ],
+    "topic_groups": "sample string",
+    "cross_paper_themes": "sample string"
+  }
+}

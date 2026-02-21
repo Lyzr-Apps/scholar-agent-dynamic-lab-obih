@@ -1,0 +1,68 @@
+{
+  "agent_name": "Research Orchestrator",
+  "agent_id": "699965650fc64800c899bc9a",
+  "description": "Coordinates the full research pipeline -- routes queries to sub-agents, handles domain confirmation prompts with the user, and aggregates final categorized results into a unified research report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "research_report": {
+      "query": "string",
+      "total_papers": "string",
+      "topic_categories": [
+        "string"
+      ],
+      "papers": [
+        {
+          "title": "string",
+          "authors": "string",
+          "abstract": "string",
+          "categories": "string",
+          "date": "string",
+          "arxiv_id": "string",
+          "url": "string",
+          "key_findings": [
+            "string"
+          ],
+          "methodology": "string",
+          "citations": "string",
+          "topic_category": "string",
+          "relevance_score": "string",
+          "objective": "string",
+          "summary": "string",
+          "formatted_citation": "string"
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "research_report": {
+      "query": "sample string",
+      "total_papers": "sample string",
+      "topic_categories": [
+        "sample string"
+      ],
+      "papers": [
+        {
+          "title": "sample string",
+          "authors": "sample string",
+          "abstract": "sample string",
+          "categories": "sample string",
+          "date": "sample string",
+          "arxiv_id": "sample string",
+          "url": "sample string",
+          "key_findings": [
+            "sample string"
+          ],
+          "methodology": "sample string",
+          "citations": "sample string",
+          "topic_category": "sample string",
+          "relevance_score": "sample string",
+          "objective": "sample string",
+          "summary": "sample string",
+          "formatted_citation": "sample string"
+        }
+      ]
+    }
+  }
+}
